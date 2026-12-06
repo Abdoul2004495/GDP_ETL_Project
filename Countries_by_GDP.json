@@ -1,0 +1,858 @@
+[
+    {
+        "Country": "World",
+        "GDP_USD_billion": 105568776
+    },
+    {
+        "Country": "United States",
+        "GDP_USD_billion": 26854599
+    },
+    {
+        "Country": "China",
+        "GDP_USD_billion": 19373586
+    },
+    {
+        "Country": "Japan",
+        "GDP_USD_billion": 4409738
+    },
+    {
+        "Country": "Germany",
+        "GDP_USD_billion": 4308854
+    },
+    {
+        "Country": "India",
+        "GDP_USD_billion": 3736882
+    },
+    {
+        "Country": "United Kingdom",
+        "GDP_USD_billion": 3158938
+    },
+    {
+        "Country": "France",
+        "GDP_USD_billion": 2923489
+    },
+    {
+        "Country": "Italy",
+        "GDP_USD_billion": 2169745
+    },
+    {
+        "Country": "Canada",
+        "GDP_USD_billion": 2089672
+    },
+    {
+        "Country": "Brazil",
+        "GDP_USD_billion": 2081235
+    },
+    {
+        "Country": "Russia",
+        "GDP_USD_billion": 2062649
+    },
+    {
+        "Country": "South Korea",
+        "GDP_USD_billion": 1721909
+    },
+    {
+        "Country": "Australia",
+        "GDP_USD_billion": 1707548
+    },
+    {
+        "Country": "Mexico",
+        "GDP_USD_billion": 1663164
+    },
+    {
+        "Country": "Spain",
+        "GDP_USD_billion": 1492432
+    },
+    {
+        "Country": "Indonesia",
+        "GDP_USD_billion": 1391778
+    },
+    {
+        "Country": "Netherlands",
+        "GDP_USD_billion": 1080880
+    },
+    {
+        "Country": "Saudi Arabia",
+        "GDP_USD_billion": 1061902
+    },
+    {
+        "Country": "Turkey",
+        "GDP_USD_billion": 1029303
+    },
+    {
+        "Country": "Switzerland",
+        "GDP_USD_billion": 869601
+    },
+    {
+        "Country": "Taiwan",
+        "GDP_USD_billion": 790728
+    },
+    {
+        "Country": "Poland",
+        "GDP_USD_billion": 748887
+    },
+    {
+        "Country": "Argentina",
+        "GDP_USD_billion": 641102
+    },
+    {
+        "Country": "Belgium",
+        "GDP_USD_billion": 624248
+    },
+    {
+        "Country": "Sweden",
+        "GDP_USD_billion": 599052
+    },
+    {
+        "Country": "Ireland",
+        "GDP_USD_billion": 594095
+    },
+    {
+        "Country": "Thailand",
+        "GDP_USD_billion": 574231
+    },
+    {
+        "Country": "Norway",
+        "GDP_USD_billion": 554105
+    },
+    {
+        "Country": "Israel",
+        "GDP_USD_billion": 539223
+    },
+    {
+        "Country": "Singapore",
+        "GDP_USD_billion": 515548
+    },
+    {
+        "Country": "Austria",
+        "GDP_USD_billion": 515199
+    },
+    {
+        "Country": "Nigeria",
+        "GDP_USD_billion": 506601
+    },
+    {
+        "Country": "United Arab Emirates",
+        "GDP_USD_billion": 498978
+    },
+    {
+        "Country": "Vietnam",
+        "GDP_USD_billion": 449094
+    },
+    {
+        "Country": "Malaysia",
+        "GDP_USD_billion": 447026
+    },
+    {
+        "Country": "Philippines",
+        "GDP_USD_billion": 440901
+    },
+    {
+        "Country": "Bangladesh",
+        "GDP_USD_billion": 420516
+    },
+    {
+        "Country": "Denmark",
+        "GDP_USD_billion": 405626
+    },
+    {
+        "Country": "South Africa",
+        "GDP_USD_billion": 399015
+    },
+    {
+        "Country": "Hong Kong",
+        "GDP_USD_billion": 382854
+    },
+    {
+        "Country": "Egypt",
+        "GDP_USD_billion": 378110
+    },
+    {
+        "Country": "Pakistan",
+        "GDP_USD_billion": 378.11
+    },
+    {
+        "Country": "Iran",
+        "GDP_USD_billion": 367970
+    },
+    {
+        "Country": "Chile",
+        "GDP_USD_billion": 358557
+    },
+    {
+        "Country": "Romania",
+        "GDP_USD_billion": 348902
+    },
+    {
+        "Country": "Colombia",
+        "GDP_USD_billion": 334689
+    },
+    {
+        "Country": "Czech Republic",
+        "GDP_USD_billion": 330483
+    },
+    {
+        "Country": "Finland",
+        "GDP_USD_billion": 301670
+    },
+    {
+        "Country": "Peru",
+        "GDP_USD_billion": 268235
+    },
+    {
+        "Country": "Iraq",
+        "GDP_USD_billion": 267893
+    },
+    {
+        "Country": "Portugal",
+        "GDP_USD_billion": 267721
+    },
+    {
+        "Country": "New Zealand",
+        "GDP_USD_billion": 251969
+    },
+    {
+        "Country": "Kazakhstan",
+        "GDP_USD_billion": 245695
+    },
+    {
+        "Country": "Greece",
+        "GDP_USD_billion": 239300
+    },
+    {
+        "Country": "Qatar",
+        "GDP_USD_billion": 219570
+    },
+    {
+        "Country": "Algeria",
+        "GDP_USD_billion": 206007
+    },
+    {
+        "Country": "Hungary",
+        "GDP_USD_billion": 188505
+    },
+    {
+        "Country": "Kuwait",
+        "GDP_USD_billion": 164713
+    },
+    {
+        "Country": "Ethiopia",
+        "GDP_USD_billion": 156083
+    },
+    {
+        "Country": "Ukraine",
+        "GDP_USD_billion": 148712
+    },
+    {
+        "Country": "Morocco",
+        "GDP_USD_billion": 138781
+    },
+    {
+        "Country": "Slovakia",
+        "GDP_USD_billion": 127533
+    },
+    {
+        "Country": "Ecuador",
+        "GDP_USD_billion": 121291
+    },
+    {
+        "Country": "Dominican Republic",
+        "GDP_USD_billion": 121289
+    },
+    {
+        "Country": "Puerto Rico",
+        "GDP_USD_billion": 120838
+    },
+    {
+        "Country": "Kenya",
+        "GDP_USD_billion": 118130
+    },
+    {
+        "Country": "Angola",
+        "GDP_USD_billion": 117877
+    },
+    {
+        "Country": "Cuba",
+        "GDP_USD_billion": 117.88
+    },
+    {
+        "Country": "Oman",
+        "GDP_USD_billion": 104902
+    },
+    {
+        "Country": "Guatemala",
+        "GDP_USD_billion": 102309
+    },
+    {
+        "Country": "Bulgaria",
+        "GDP_USD_billion": 100635
+    },
+    {
+        "Country": "Venezuela",
+        "GDP_USD_billion": 96628
+    },
+    {
+        "Country": "Uzbekistan",
+        "GDP_USD_billion": 92332
+    },
+    {
+        "Country": "Luxembourg",
+        "GDP_USD_billion": 86971
+    },
+    {
+        "Country": "Tanzania",
+        "GDP_USD_billion": 85421
+    },
+    {
+        "Country": "Turkmenistan",
+        "GDP_USD_billion": 82649
+    },
+    {
+        "Country": "Croatia",
+        "GDP_USD_billion": 78881
+    },
+    {
+        "Country": "Lithuania",
+        "GDP_USD_billion": 78346
+    },
+    {
+        "Country": "Costa Rica",
+        "GDP_USD_billion": 77777
+    },
+    {
+        "Country": "Uruguay",
+        "GDP_USD_billion": 77313
+    },
+    {
+        "Country": "Panama",
+        "GDP_USD_billion": 77257
+    },
+    {
+        "Country": "Ivory Coast",
+        "GDP_USD_billion": 77047
+    },
+    {
+        "Country": "Sri Lanka",
+        "GDP_USD_billion": 77.05
+    },
+    {
+        "Country": "Serbia",
+        "GDP_USD_billion": 73961
+    },
+    {
+        "Country": "Belarus",
+        "GDP_USD_billion": 73543
+    },
+    {
+        "Country": "Azerbaijan",
+        "GDP_USD_billion": 70030
+    },
+    {
+        "Country": "DR Congo",
+        "GDP_USD_billion": 69474
+    },
+    {
+        "Country": "Slovenia",
+        "GDP_USD_billion": 68108
+    },
+    {
+        "Country": "Ghana",
+        "GDP_USD_billion": 66622
+    },
+    {
+        "Country": "Myanmar",
+        "GDP_USD_billion": 63988
+    },
+    {
+        "Country": "Jordan",
+        "GDP_USD_billion": 52061
+    },
+    {
+        "Country": "Tunisia",
+        "GDP_USD_billion": 49815
+    },
+    {
+        "Country": "Uganda",
+        "GDP_USD_billion": 49792
+    },
+    {
+        "Country": "Cameroon",
+        "GDP_USD_billion": 48625
+    },
+    {
+        "Country": "Latvia",
+        "GDP_USD_billion": 47398
+    },
+    {
+        "Country": "Sudan",
+        "GDP_USD_billion": 46705
+    },
+    {
+        "Country": "Libya",
+        "GDP_USD_billion": 46297
+    },
+    {
+        "Country": "Bolivia",
+        "GDP_USD_billion": 46097
+    },
+    {
+        "Country": "Bahrain",
+        "GDP_USD_billion": 44870
+    },
+    {
+        "Country": "Paraguay",
+        "GDP_USD_billion": 42820
+    },
+    {
+        "Country": "Nepal",
+        "GDP_USD_billion": 42097
+    },
+    {
+        "Country": "Estonia",
+        "GDP_USD_billion": 41551
+    },
+    {
+        "Country": "Macau",
+        "GDP_USD_billion": 35841
+    },
+    {
+        "Country": "El Salvador",
+        "GDP_USD_billion": 33752
+    },
+    {
+        "Country": "Honduras",
+        "GDP_USD_billion": 32860
+    },
+    {
+        "Country": "Papua New Guinea",
+        "GDP_USD_billion": 31362
+    },
+    {
+        "Country": "Senegal",
+        "GDP_USD_billion": 31221
+    },
+    {
+        "Country": "Cyprus",
+        "GDP_USD_billion": 30864
+    },
+    {
+        "Country": "Cambodia",
+        "GDP_USD_billion": 30628
+    },
+    {
+        "Country": "Zimbabwe",
+        "GDP_USD_billion": 29931
+    },
+    {
+        "Country": "Zambia",
+        "GDP_USD_billion": 29272
+    },
+    {
+        "Country": "Iceland",
+        "GDP_USD_billion": 28625
+    },
+    {
+        "Country": "Bosnia and Herzegovina",
+        "GDP_USD_billion": 28488
+    },
+    {
+        "Country": "Trinidad and Tobago",
+        "GDP_USD_billion": 28223
+    },
+    {
+        "Country": "Georgia",
+        "GDP_USD_billion": 27947
+    },
+    {
+        "Country": "Haiti",
+        "GDP_USD_billion": 26580
+    },
+    {
+        "Country": "Lebanon",
+        "GDP_USD_billion": 26.58
+    },
+    {
+        "Country": "Armenia",
+        "GDP_USD_billion": 23725
+    },
+    {
+        "Country": "Guinea",
+        "GDP_USD_billion": 23330
+    },
+    {
+        "Country": "Burkina Faso",
+        "GDP_USD_billion": 21076
+    },
+    {
+        "Country": "Mali",
+        "GDP_USD_billion": 20776
+    },
+    {
+        "Country": "Gabon",
+        "GDP_USD_billion": 20330
+    },
+    {
+        "Country": "Albania",
+        "GDP_USD_billion": 20177
+    },
+    {
+        "Country": "Afghanistan",
+        "GDP_USD_billion": 20.18
+    },
+    {
+        "Country": "Mozambique",
+        "GDP_USD_billion": 19909
+    },
+    {
+        "Country": "Palestine",
+        "GDP_USD_billion": 19206
+    },
+    {
+        "Country": "Botswana",
+        "GDP_USD_billion": 19572
+    },
+    {
+        "Country": "Yemen",
+        "GDP_USD_billion": 19529
+    },
+    {
+        "Country": "Malta",
+        "GDP_USD_billion": 19405
+    },
+    {
+        "Country": "Benin",
+        "GDP_USD_billion": 19236
+    },
+    {
+        "Country": "Nicaragua",
+        "GDP_USD_billion": 17287
+    },
+    {
+        "Country": "Jamaica",
+        "GDP_USD_billion": 17254
+    },
+    {
+        "Country": "Mongolia",
+        "GDP_USD_billion": 16908
+    },
+    {
+        "Country": "Niger",
+        "GDP_USD_billion": 16617
+    },
+    {
+        "Country": "Guyana",
+        "GDP_USD_billion": 16309
+    },
+    {
+        "Country": "Brunei",
+        "GDP_USD_billion": 15988
+    },
+    {
+        "Country": "Madagascar",
+        "GDP_USD_billion": 15969
+    },
+    {
+        "Country": "North Korea",
+        "GDP_USD_billion": 15.97
+    },
+    {
+        "Country": "Moldova",
+        "GDP_USD_billion": 15829
+    },
+    {
+        "Country": "Syria",
+        "GDP_USD_billion": 15.83
+    },
+    {
+        "Country": "North Macedonia",
+        "GDP_USD_billion": 15278
+    },
+    {
+        "Country": "Equatorial Guinea",
+        "GDP_USD_billion": 15099
+    },
+    {
+        "Country": "Mauritius",
+        "GDP_USD_billion": 14570
+    },
+    {
+        "Country": "Bahamas",
+        "GDP_USD_billion": 14114
+    },
+    {
+        "Country": "Laos",
+        "GDP_USD_billion": 14091
+    },
+    {
+        "Country": "Namibia",
+        "GDP_USD_billion": 13486
+    },
+    {
+        "Country": "Rwanda",
+        "GDP_USD_billion": 13149
+    },
+    {
+        "Country": "Congo",
+        "GDP_USD_billion": 13031
+    },
+    {
+        "Country": "Tajikistan",
+        "GDP_USD_billion": 12796
+    },
+    {
+        "Country": "Kyrgyzstan",
+        "GDP_USD_billion": 12309
+    },
+    {
+        "Country": "Chad",
+        "GDP_USD_billion": 11962
+    },
+    {
+        "Country": "Malawi",
+        "GDP_USD_billion": 11277
+    },
+    {
+        "Country": "Mauritania",
+        "GDP_USD_billion": 10966
+    },
+    {
+        "Country": "New Caledonia",
+        "GDP_USD_billion": 10.97
+    },
+    {
+        "Country": "Kosovo",
+        "GDP_USD_billion": 9990
+    },
+    {
+        "Country": "Togo",
+        "GDP_USD_billion": 9001
+    },
+    {
+        "Country": "Somalia",
+        "GDP_USD_billion": 8738
+    },
+    {
+        "Country": "Monaco",
+        "GDP_USD_billion": 8.74
+    },
+    {
+        "Country": "Bermuda",
+        "GDP_USD_billion": null
+    },
+    {
+        "Country": "Montenegro",
+        "GDP_USD_billion": 7027
+    },
+    {
+        "Country": "South Sudan",
+        "GDP_USD_billion": 7012
+    },
+    {
+        "Country": "Maldives",
+        "GDP_USD_billion": 7004
+    },
+    {
+        "Country": "Liechtenstein",
+        "GDP_USD_billion": 7.0
+    },
+    {
+        "Country": "Barbados",
+        "GDP_USD_billion": 6117
+    },
+    {
+        "Country": "French Polynesia",
+        "GDP_USD_billion": 6.12
+    },
+    {
+        "Country": "Cayman Islands",
+        "GDP_USD_billion": null
+    },
+    {
+        "Country": "Fiji",
+        "GDP_USD_billion": 5385
+    },
+    {
+        "Country": "Eswatini",
+        "GDP_USD_billion": 4824
+    },
+    {
+        "Country": "Liberia",
+        "GDP_USD_billion": 4375
+    },
+    {
+        "Country": "Djibouti",
+        "GDP_USD_billion": 3916
+    },
+    {
+        "Country": "Andorra",
+        "GDP_USD_billion": 3669
+    },
+    {
+        "Country": "Aruba",
+        "GDP_USD_billion": 3633
+    },
+    {
+        "Country": "Sierra Leone",
+        "GDP_USD_billion": 3520
+    },
+    {
+        "Country": "Suriname",
+        "GDP_USD_billion": 3470
+    },
+    {
+        "Country": "Burundi",
+        "GDP_USD_billion": 3234
+    },
+    {
+        "Country": "Belize",
+        "GDP_USD_billion": 3162
+    },
+    {
+        "Country": "Greenland",
+        "GDP_USD_billion": 3.16
+    },
+    {
+        "Country": "Central African Republic",
+        "GDP_USD_billion": 2736
+    },
+    {
+        "Country": "Cura\u00e7ao",
+        "GDP_USD_billion": 2.74
+    },
+    {
+        "Country": "Bhutan",
+        "GDP_USD_billion": 2683
+    },
+    {
+        "Country": "Eritrea",
+        "GDP_USD_billion": 2666
+    },
+    {
+        "Country": "Lesotho",
+        "GDP_USD_billion": 2584
+    },
+    {
+        "Country": "Cape Verde",
+        "GDP_USD_billion": 2468
+    },
+    {
+        "Country": "Gambia",
+        "GDP_USD_billion": 2277
+    },
+    {
+        "Country": "Saint Lucia",
+        "GDP_USD_billion": 2262
+    },
+    {
+        "Country": "East Timor",
+        "GDP_USD_billion": 1988
+    },
+    {
+        "Country": "Seychelles",
+        "GDP_USD_billion": 1950
+    },
+    {
+        "Country": "Guinea-Bissau",
+        "GDP_USD_billion": 1887
+    },
+    {
+        "Country": "Antigua and Barbuda",
+        "GDP_USD_billion": 1864
+    },
+    {
+        "Country": "San Marino",
+        "GDP_USD_billion": 1807
+    },
+    {
+        "Country": "Zanzibar",
+        "GDP_USD_billion": 1.81
+    },
+    {
+        "Country": "Solomon Islands",
+        "GDP_USD_billion": 1701
+    },
+    {
+        "Country": "British Virgin Islands",
+        "GDP_USD_billion": 1.7
+    },
+    {
+        "Country": "Comoros",
+        "GDP_USD_billion": 1348
+    },
+    {
+        "Country": "Grenada",
+        "GDP_USD_billion": 1274
+    },
+    {
+        "Country": "Vanuatu",
+        "GDP_USD_billion": 1064
+    },
+    {
+        "Country": "Saint Kitts and Nevis",
+        "GDP_USD_billion": 1052
+    },
+    {
+        "Country": "Saint Vincent and the Grenadines",
+        "GDP_USD_billion": 1039
+    },
+    {
+        "Country": "Turks and Caicos Islands",
+        "GDP_USD_billion": 1.04
+    },
+    {
+        "Country": "Samoa",
+        "GDP_USD_billion": 898
+    },
+    {
+        "Country": "Sint Maarten",
+        "GDP_USD_billion": 0.9
+    },
+    {
+        "Country": "Dominica",
+        "GDP_USD_billion": 681
+    },
+    {
+        "Country": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+        "GDP_USD_billion": 625
+    },
+    {
+        "Country": "Tonga",
+        "GDP_USD_billion": 541
+    },
+    {
+        "Country": "Micronesia",
+        "GDP_USD_billion": 456
+    },
+    {
+        "Country": "Marshall Islands",
+        "GDP_USD_billion": 291
+    },
+    {
+        "Country": "Cook Islands",
+        "GDP_USD_billion": 0.29
+    },
+    {
+        "Country": "Palau",
+        "GDP_USD_billion": 262
+    },
+    {
+        "Country": "Anguilla",
+        "GDP_USD_billion": 0.26
+    },
+    {
+        "Country": "Kiribati",
+        "GDP_USD_billion": 248
+    },
+    {
+        "Country": "Nauru",
+        "GDP_USD_billion": 151
+    },
+    {
+        "Country": "Montserrat",
+        "GDP_USD_billion": 0.15
+    },
+    {
+        "Country": "Tuvalu",
+        "GDP_USD_billion": 65
+    }
+]
