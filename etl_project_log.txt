@@ -1,0 +1,230 @@
+2026-12-07 04:44:11 - INFO - GDP ETL pipeline started.
+2026-12-07 04:55:16 - INFO - GDP ETL pipeline started.
+2026-12-07 04:55:16 - INFO - Starting data extraction.
+2026-12-07 04:55:19 - INFO - Data extraction successful.
+2026-12-07 04:55:19 - INFO - Starting data transformation.
+2026-12-07 04:55:19 - INFO - Data transformation completed. Total records: 214
+2026-12-07 04:55:19 - INFO - Starting JSON export.
+2026-12-07 04:55:19 - INFO - JSON file successfully created.
+2026-12-07 04:55:20 - INFO - SQLite database successfully updated. Records inserted: 214
+2026-12-07 05:04:42 - INFO - GDP ETL pipeline started.
+2026-12-07 05:04:42 - INFO - Starting data extraction.
+2026-12-07 05:07:09 - INFO - GDP ETL pipeline started.
+2026-12-07 05:07:09 - INFO - Starting data extraction.
+2026-12-07 05:07:09 - ERROR - Data extraction failed.
+Traceback (most recent call last):
+  File "C:\Users\User\OneDrive\Desktop\IBM_course\GDP_ETL_Project\etl_project_gdp.py", line 25, in <module>
+    response = requests.get(url, timeout = 30)
+  File "C:\Users\User\AppData\Roaming\Python\Python314\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\User\AppData\Roaming\Python\Python314\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\AppData\Roaming\Python\Python314\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\User\AppData\Roaming\Python\Python314\site-packages\requests\sessions.py", line 778, in send
+    adapter = self.get_adapter(url=request.url)
+  File "C:\Users\User\AppData\Roaming\Python\Python314\site-packages\requests\sessions.py", line 881, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'ahttps://web.archive.org/web/20230902185326/https://en.wikipedia.org/wiki/List_of_countries_by_GDP_%28nominal%29'
+2026-12-07 05:46:38 - INFO - GDP ETL pipeline started.
+2026-12-07 05:46:38 - INFO - Starting data extraction.
+2026-12-07 05:46:41 - INFO - Data extraction successful.
+2026-12-07 05:46:41 - INFO - Starting data transformation.
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 1
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 2
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 3
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 4
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 5
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 6
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 7
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 8
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 9
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 10
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 11
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 12
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 13
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 14
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 15
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 16
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 17
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 18
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 19
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 20
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 21
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 22
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 23
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 24
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 25
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 26
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 27
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 28
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 29
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 30
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 31
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 32
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 33
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 34
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 35
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 36
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 37
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 38
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 39
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 40
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 41
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 42
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 43
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 44
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 45
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 46
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 47
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 48
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 49
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 50
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 51
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 52
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 53
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 54
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 55
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 56
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 57
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 58
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 59
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 60
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 61
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 62
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 63
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 64
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 65
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 66
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 67
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 68
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 69
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 70
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 71
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 72
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 73
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 74
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 75
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 76
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 77
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 78
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 79
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 80
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 81
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 82
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 83
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 84
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 85
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 86
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 87
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 88
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 89
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 90
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 91
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 92
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 93
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 94
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 95
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 96
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 97
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 98
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 99
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 100
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 101
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 102
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 103
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 104
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 105
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 106
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 107
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 108
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 109
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 110
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 111
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 112
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 113
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 114
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 115
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 116
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 117
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 118
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 119
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 120
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 121
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 122
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 123
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 124
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 125
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 126
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 127
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 128
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 129
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 130
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 131
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 132
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 133
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 134
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 135
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 136
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 137
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 138
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 139
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 140
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 141
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 142
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 143
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 144
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 145
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 146
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 147
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 148
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 149
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 150
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 151
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 152
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 153
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 154
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 155
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 156
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 157
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 158
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 159
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 160
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 161
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 162
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 163
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 164
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 165
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 166
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 167
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 168
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 169
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 170
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 171
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 172
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 173
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 174
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 175
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 176
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 177
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 178
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 179
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 180
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 181
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 182
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 183
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 184
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 185
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 186
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 187
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 188
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 189
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 190
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 191
+2026-12-07 05:46:41 - INFO - Data transformation completed. Total records: 192
+2026-12-07 05:46:41 - INFO - Starting JSON export.
+2026-12-07 05:46:41 - INFO - JSON file successfully created.
+2026-12-07 05:46:41 - INFO - Starting SQLite data loading.
+2026-12-07 05:46:41 - INFO - SQLite database successfully updated. Records inserted: 192
+2026-12-07 05:46:41 - INFO - SQLite database connection closed.
